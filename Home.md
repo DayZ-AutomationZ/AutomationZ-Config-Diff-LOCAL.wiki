@@ -1,4 +1,5 @@
 ## Main Menu Overview 
+This tool never modifies your files — it only copies and compares them.
 
 This is the main interface of **AutomationZ Config Diff**. [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
 
