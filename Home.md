@@ -1,6 +1,6 @@
-## Main Menu Overview
+## Main Menu Overview 
 
-This is the main interface of **AutomationZ Config Diff**.
+This is the main interface of **AutomationZ Config Diff**. [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
 
 From this menu you can:
 - Create configuration snapshots
@@ -139,5 +139,14 @@ It helps server admins:
 ✔ Works offline  
 ✔ Safe and read-only  
 
-Created by **Danny van den Brande**
+### 💚 Support my projects
+
+AutomationZ tools are built for server owners by a server owner.  
+If these tools save you time or help your community, consider supporting development.
+
+☕ Ko-fi: https://ko-fi.com/dannyvandenbrande  
+💬 Discord: https://discord.gg/6g8EPES3BP  
+
+Created by **Danny van den Brande**  
+DayZ AutomationZ
 
