@@ -66,5 +66,78 @@ This allows the tool to detect:
 - Changed values
 
 [![Config_Diff_Available_Snapshots_report_written.png](https://i.postimg.cc/nrZ0Sdhn/Config_Diff_Available_Snapshots_report_written.png)](https://postimg.cc/wyfX7QNr)
+## Diff Report Generated
 
+After comparison, a Markdown report is generated automatically.
+
+The report is saved in:
+reports/
+
+Example filename:
+diff_before_update__VS__after_update.md
+
+The report clearly shows:
+- + Added entries
+- - Removed entries
+- ⚠ Changed values
+
+This is ideal for debugging broken configs.
+
+[![Config_Diff_locate_snapshots_reports_folders.png](https://i.postimg.cc/D0FBpCwh/Config_Diff_locate_snapshots_reports_folders.png)](https://postimg.cc/HcZwV9Mv)
+## Opening Snapshot & Report Folders
+
+This option opens the relevant folders automatically:
+
+- snapshots/ → stored configuration states
+- reports/ → generated diff reports
+
+Useful if you want to inspect files manually or share reports.
+
+[![Config_Diff_CLI_Examples.png](https://i.postimg.cc/7hDmtBZw/Config_Diff_CLI_Examples.png)](https://postimg.cc/1nCGfrFj)
+## Command-Line Usage
+
+AutomationZ Config Diff also works via CLI.
+
+Examples:
+
+python app/main.py init
+python app/main.py snapshot --name before_update
+python app/main.py diff --a before_update --b after_update
+
+This is useful for:
+- Power users
+- Linux servers
+- Automation scripts
+
+## Typical Use Case (DayZ / Game Servers)
+
+Use this tool when:
+- Loot suddenly breaks
+- A mod update changes behavior
+- A DayZ update alters configs
+- You want proof of what changed
+
+### Recommended Workflow
+1. Take snapshot before changes
+2. Update server or modify configs
+3. Take snapshot after changes
+4. Compare snapshots
+5. Read report and fix issues confidently
+
+# AutomationZ Config Diff
+
+AutomationZ Config Diff is a snapshot and comparison tool for server configuration files.
+
+It helps server admins:
+- Track changes
+- Debug broken configs
+- Compare backups safely
+- Understand exactly what changed
+
+✔ No server access required  
+✔ No DayZ mods required  
+✔ Works offline  
+✔ Safe and read-only  
+
+Created by **Danny van den Brande**
 
