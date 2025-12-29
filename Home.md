@@ -151,3 +151,13 @@ If these tools save you time or help your community, consider supporting develop
 Created by **Danny van den Brande**  
 DayZ AutomationZ
 
+- AutomationZ Mod Update Auto Deploy (steam workshop)
+- AutomationZ Restart Companion (works together with Mod Update Auto Deploy)
+- AutomationZ Uploader
+- AutomationZ Scheduler
+- AutomationZ Server Backup Scheduler
+- AutomationZ Server Health
+- AutomationZ Config Diff 
+- AutomationZ Admin Orchestrator
+- AutomationZ Log Cleanup Scheduler
+- AutomationZ_Restart_Loop_Guard
